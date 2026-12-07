@@ -10,6 +10,7 @@ Entry point: **meda-fe-dev** (auto-activates or `/meda-fe-dev`). Commands:
 - `/meda-fe-component` — build a component.
 - `/meda-fe-endpoint` — integrate a Java API endpoint (types + client + hook).
 - `/meda-fe-review` — review frontend code.
+- `/fe-regulatorio` — regulatory compliance check (legends, logos, CONDUSEF, Banxico, session, privacy).
 - `/meda-fe-test` — generate tests.
 
 State rule: Zustand default; Redux Toolkit for complex global state. Data: TanStack + RSC recommended.
