@@ -34,6 +34,9 @@ Audit frontend code against MEDA standards. Report only, no implementation.
   with untrusted data; inputs sanitized.
 - **Performance (`fe-quality`):** no obvious bundle bloat; images optimized; heavy components lazy.
 - **Prohibited practices:** verify the FE P0 list.
+- **Regulatory (`fe-regulatorio`):** when the change touches legends, footers, legal screens, logos,
+  marketing copy, session/login, transfers/SPEI screens, onboarding, privacy notice or cookies, run
+  the `fe-regulatorio` priority checks for the touched areas and cite the REG-* IDs in the findings.
 
 ## Report
 ```
